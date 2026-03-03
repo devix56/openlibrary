@@ -1,0 +1,189 @@
+---
+# 0. Prometheus ServiceAccount
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: prometheus
+  namespace: openlibrary
+
+---
+# 1. ClusterRole for scraping nodes (cAdvisor)
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: prometheus-kubelet
+rules:
+  - apiGroups: [""]
+    resources:
+      - nodes
+      - nodes/metrics
+      - nodes/proxy
+      - nodes/stats
+      - nodes/spec
+      - services
+      - endpoints
+      - pods
+    verbs:
+      - get
+      - list
+      - watch
+
+---
+# 2. ClusterRoleBinding for Prometheus
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: prometheus-kubelet
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: prometheus-kubelet
+subjects:
+  - kind: ServiceAccount
+    name: prometheus
+    namespace: openlibrary
+
+---
+# 3. Prometheus ConfigMap
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: prometheus-config
+  namespace: openlibrary
+data:
+  prometheus.yml: |
+    global:
+      scrape_interval: 5s
+      evaluation_interval: 5s
+
+    scrape_configs:
+      # Spring Boot services
+      - job_name: openlibrary-core
+        metrics_path: /actuator/prometheus
+        static_configs:
+          - targets: ['openlib-core:8080']
+      
+      - job_name: openlibrary-userservice
+        metrics_path: /actuator/prometheus
+        static_configs:
+          - targets: ['userservice:8081']
+      
+      - job_name: openlibrary-loanservice
+        metrics_path: /actuator/prometheus
+        static_configs:
+          - targets: ['loanservice:8082']
+      
+      - job_name: openlibrary-bookservice
+        metrics_path: /actuator/prometheus
+        static_configs:
+          - targets: ['bookservice:8083']
+
+      # Kafka exporter
+      - job_name: "kafka-exporter"
+        static_configs:
+          - targets: ["kafka-exporter:9308"]
+
+      # cAdvisor scraping
+      - job_name: 'kubernetes-cadvisor'
+        scheme: https
+        kubernetes_sd_configs:
+          - role: node
+        tls_config:
+          insecure_skip_verify: true
+        metrics_path: /metrics/cadvisor
+        bearer_token_file: /var/run/secrets/kubernetes.io/serviceaccount/token
+
+      - job_name: 'kube-state-metrics'
+        kubernetes_sd_configs:
+          - role: endpoints
+        relabel_configs:
+          - source_labels: [ __meta_kubernetes_service_name ]
+            regex: kube-state-metrics
+            action: keep
+          - source_labels: [ __meta_kubernetes_namespace ]
+            regex: kube-state-metrics
+            action: keep
+---
+# 4. Prometheus Deployment
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: prometheus
+  namespace: openlibrary
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: prometheus
+  template:
+    metadata:
+      labels:
+        app: prometheus
+    spec:
+      serviceAccountName: prometheus
+      securityContext:
+        fsGroup: 472
+        runAsUser: 472
+        runAsGroup: 472
+      containers:
+        - name: prometheus
+          image: prom/prometheus:latest
+          securityContext:
+            allowPrivilegeEscalation: false
+            runAsNonRoot: true
+            runAsUser: 472
+          args:
+            - "--config.file=/etc/prometheus/prometheus.yml"
+            - "--storage.tsdb.path=/prometheus"
+          ports:
+            - containerPort: 9090
+          volumeMounts:
+            - name: config
+              mountPath: /etc/prometheus
+            - name: prometheus-data
+              mountPath: /prometheus
+          resources:
+            requests:
+              cpu: "200m"
+              memory: "512Mi"
+            limits:
+              cpu: "500m"
+              memory: "512Mi"
+      volumes:
+        - name: config
+          configMap:
+            name: prometheus-config
+        - name: prometheus-data
+          persistentVolumeClaim:
+            claimName: prometheus-pvc
+
+---
+# 5. Prometheus Service
+apiVersion: v1
+kind: Service
+metadata:
+  name: prometheus
+  namespace: openlibrary
+spec:
+  type: LoadBalancer
+  selector:
+    app: prometheus
+  ports:
+    - port: 9090
+      targetPort: 9090
+
+---
+# 6. Prometheus PVC
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: prometheus-pvc
+  namespace: openlibrary
+spec:
+  accessModes:
+    - ReadWriteOnce
+  storageClassName: gp2
+  volumeName: pvc-79299869-a5b4-4715-a316-f13964bf5d2a
+  resources:
+    requests:
+      storage: 100Gi

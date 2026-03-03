@@ -1,0 +1,13 @@
+de/hda/stdalacro/openlibrary/bookservice/OpenLibraryBookServiceApplication.class
+de/hda/stdalacro/openlibrary/bookservice/boundary/eda/BookProducer.class
+de/hda/stdalacro/openlibrary/bookservice/logging/RequestResponseLoggingInterceptor.class
+de/hda/stdalacro/openlibrary/bookservice/healthcheck/HealthcheckResource.class
+de/hda/stdalacro/openlibrary/bookservice/entity/BookBE.class
+de/hda/stdalacro/openlibrary/bookservice/OpenLibraryBookServiceConfig.class
+de/hda/stdalacro/openlibrary/bookservice/mapper/BookMapperImpl.class
+de/hda/stdalacro/openlibrary/bookservice/exceptions/BookServiceException.class
+de/hda/stdalacro/openlibrary/bookservice/boundary/eda/BookConsumer.class
+de/hda/stdalacro/openlibrary/bookservice/entity/BookRepo.class
+de/hda/stdalacro/openlibrary/bookservice/entity/BookBE$BookBEBuilder.class
+de/hda/stdalacro/openlibrary/bookservice/mapper/BookMapper.class
+de/hda/stdalacro/openlibrary/bookservice/boundary/rest/BookServiceResource.class

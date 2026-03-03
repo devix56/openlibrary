@@ -1,0 +1,11 @@
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-bookservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/exceptions/BookServiceException.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-bookservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/logging/RequestResponseLoggingInterceptor.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-bookservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/boundary/rest/BookServiceResource.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-bookservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/OpenLibraryBookServiceConfig.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-bookservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/entity/BookRepo.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-bookservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/boundary/eda/BookConsumer.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-bookservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/healthcheck/HealthcheckResource.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-bookservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/entity/BookBE.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-bookservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/mapper/BookMapper.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-bookservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/boundary/eda/BookProducer.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-bookservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/OpenLibraryBookServiceApplication.java

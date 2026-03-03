@@ -1,0 +1,62 @@
+# Book Service
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: bookservice
+  namespace: openlibrary
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: bookservice
+  template:
+    metadata:
+      labels:
+        app: bookservice
+      annotations:
+        prometheus.io/scrape: "true"            # Enable scraping
+        prometheus.io/port: "8083"              # Node-exporter / cAdvisor port (via kubelet)
+        prometheus.io/path: "/metrics/cadvisor" # Endpoint to scrape container metrics
+    spec:
+      imagePullSecrets:
+        - name: gitlab-registry
+      containers:
+        - name: bookservice
+          image: registry.code.fbi.h-da.de/stdalacro/openlibrary/openlibrary_bookservice:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 8083
+          envFrom:
+            - configMapRef:
+                name: openlibrary-service-urls
+            - configMapRef:
+                name: openlibrary-global-flags
+          env:
+            - name: SPRING_DATASOURCE_URL
+              value: jdbc:postgresql://bookdb:5432/bookdb
+            - name: SPRING_DATASOURCE_USERNAME
+              valueFrom:
+                secretKeyRef:
+                  name: db-credentials
+                  key: username
+            - name: SPRING_DATASOURCE_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: db-credentials
+                  key: password
+            - name: SPRING_KAFKA_BOOTSTRAP_SERVERS
+              value: kafka:9092
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: bookservice
+  namespace: openlibrary
+spec:
+  selector:
+    app: bookservice
+  ports:
+    - protocol: TCP
+      port: 8083
+      targetPort: 8083

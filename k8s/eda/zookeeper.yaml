@@ -1,0 +1,47 @@
+# ---------------------------------------------
+# Zookeeper Deployment + Service
+# ---------------------------------------------
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: zookeeper
+  namespace: openlibrary
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: zookeeper
+  template:
+    metadata:
+      labels:
+        app: zookeeper
+      annotations:
+        prometheus.io/scrape: "true"            # Enable scraping
+        prometheus.io/port: "9100"              # Node-exporter / cAdvisor port (via kubelet)
+        prometheus.io/path: "/metrics/cadvisor" # Endpoint to scrape container metrics
+    spec:
+      containers:
+        - name: zookeeper
+          image: confluentinc/cp-zookeeper:7.5.0
+          ports:
+            - containerPort: 2181
+          env:
+            - name: ZOOKEEPER_CLIENT_PORT
+              value: "2181"
+            - name: ZOOKEEPER_TICK_TIME
+              value: "2000"
+
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: zookeeper
+  namespace: openlibrary
+spec:
+  selector:
+    app: zookeeper
+  ports:
+    - protocol: TCP
+      port: 2181
+      targetPort: 2181

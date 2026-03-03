@@ -1,0 +1,14 @@
+de/hda/stdalacro/openlibrary/core/control/LoanBA.class
+de/hda/stdalacro/openlibrary/core/boundary/rest/LoansResource.class
+de/hda/stdalacro/openlibrary/core/boundary/rest/BooksResource.class
+de/hda/stdalacro/openlibrary/core/exceptions/LoanException.class
+de/hda/stdalacro/openlibrary/core/healthcheck/HealthcheckResource.class
+de/hda/stdalacro/openlibrary/core/control/LoanBA$1.class
+de/hda/stdalacro/openlibrary/core/OpenLibraryCoreConfig.class
+de/hda/stdalacro/openlibrary/core/boundary/rest/UsersResource.class
+de/hda/stdalacro/openlibrary/core/control/UserBA.class
+de/hda/stdalacro/openlibrary/core/exceptions/UserException.class
+de/hda/stdalacro/openlibrary/core/control/BookBA$1.class
+de/hda/stdalacro/openlibrary/core/control/BookBA.class
+de/hda/stdalacro/openlibrary/core/OpenLibraryApplication.class
+de/hda/stdalacro/openlibrary/core/exceptions/BookException.class

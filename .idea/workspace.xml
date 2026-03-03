@@ -1,0 +1,1135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2745bddd-5c86-43a3-ae47-9b2483cb789f" name="Changes" comment="doc: added all EDA test runs">
+      <change afterPath="$PROJECT_DIR$/k8s/hybrid/restart-hybrid.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/k8s/rest/restart-rest.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/openlibrary-core/monitoring/jmx-config.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-100users/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-100users/js/bootstrap.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-100users/js/ellipsis.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-100users/js/gatling.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-100users/js/highcharts-more.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-100users/js/highstock.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-100users/js/jquery-3.7.1.slim.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-100users/js/menu.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-100users/js/stats.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-100users/js/theme.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-100users/req_create-loan-1115879796.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-100users/req_create-user-1116151887.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-100users/req_return-loan-123198912.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-100users/simulation.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-100users/style/bootstrap.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-100users/style/close.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-100users/style/executions.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-100users/style/expand.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-100users/style/favicon.ico" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-100users/style/fullscreen.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-100users/style/logo-dark.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-100users/style/logo-light.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-100users/style/sort-down.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-100users/style/sort-up.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-100users/style/sort.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-100users/style/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-100users/style/time.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-25users/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-25users/js/bootstrap.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-25users/js/ellipsis.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-25users/js/gatling.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-25users/js/highcharts-more.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-25users/js/highstock.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-25users/js/jquery-3.7.1.slim.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-25users/js/menu.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-25users/js/stats.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-25users/js/theme.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-25users/req_create-loan-1115879796.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-25users/req_create-user-1116151887.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-25users/req_return-loan-123198912.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-25users/simulation.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-25users/style/bootstrap.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-25users/style/close.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-25users/style/executions.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-25users/style/expand.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-25users/style/favicon.ico" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-25users/style/fullscreen.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-25users/style/logo-dark.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-25users/style/logo-light.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-25users/style/sort-down.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-25users/style/sort-up.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-25users/style/sort.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-25users/style/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-25users/style/time.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-50users/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-50users/js/bootstrap.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-50users/js/ellipsis.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-50users/js/gatling.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-50users/js/highcharts-more.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-50users/js/highstock.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-50users/js/jquery-3.7.1.slim.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-50users/js/menu.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-50users/js/stats.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-50users/js/theme.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-50users/req_create-loan-1115879796.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-50users/req_create-user-1116151887.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-50users/req_return-loan-123198912.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-50users/simulation.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-50users/style/bootstrap.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-50users/style/close.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-50users/style/executions.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-50users/style/expand.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-50users/style/favicon.ico" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-50users/style/fullscreen.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-50users/style/logo-dark.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-50users/style/logo-light.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-50users/style/sort-down.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-50users/style/sort-up.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-50users/style/sort.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-50users/style/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf1-50users/style/time.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-25users/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-25users/js/bootstrap.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-25users/js/ellipsis.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-25users/js/gatling.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-25users/js/highcharts-more.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-25users/js/highstock.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-25users/js/jquery-3.7.1.slim.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-25users/js/menu.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-25users/js/stats.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-25users/js/theme.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-25users/req_create-loan-1115879796.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-25users/req_create-user-1116151887.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-25users/req_return-loan-123198912.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-25users/simulation.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-25users/style/bootstrap.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-25users/style/close.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-25users/style/executions.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-25users/style/expand.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-25users/style/favicon.ico" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-25users/style/fullscreen.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-25users/style/logo-dark.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-25users/style/logo-light.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-25users/style/sort-down.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-25users/style/sort-up.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-25users/style/sort.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-25users/style/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-25users/style/time.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-50users/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-50users/js/bootstrap.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-50users/js/ellipsis.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-50users/js/gatling.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-50users/js/highcharts-more.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-50users/js/highstock.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-50users/js/jquery-3.7.1.slim.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-50users/js/menu.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-50users/js/stats.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-50users/js/theme.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-50users/req_create-loan-1115879796.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-50users/req_create-user-1116151887.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-50users/req_return-loan-123198912.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-50users/simulation.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-50users/style/bootstrap.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-50users/style/close.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-50users/style/executions.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-50users/style/expand.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-50users/style/favicon.ico" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-50users/style/fullscreen.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-50users/style/logo-dark.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-50users/style/logo-light.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-50users/style/sort-down.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-50users/style/sort-up.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-50users/style/sort.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-50users/style/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf2-50users/style/time.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-25users/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-25users/js/bootstrap.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-25users/js/ellipsis.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-25users/js/gatling.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-25users/js/highcharts-more.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-25users/js/highstock.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-25users/js/jquery-3.7.1.slim.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-25users/js/menu.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-25users/js/stats.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-25users/js/theme.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-25users/req_create-loan-1115879796.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-25users/req_create-user-1116151887.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-25users/req_return-loan-123198912.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-25users/simulation.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-25users/style/bootstrap.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-25users/style/close.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-25users/style/executions.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-25users/style/expand.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-25users/style/favicon.ico" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-25users/style/fullscreen.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-25users/style/logo-dark.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-25users/style/logo-light.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-25users/style/sort-down.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-25users/style/sort-up.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-25users/style/sort.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-25users/style/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-25users/style/time.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-50users/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-50users/js/bootstrap.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-50users/js/ellipsis.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-50users/js/gatling.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-50users/js/highcharts-more.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-50users/js/highstock.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-50users/js/jquery-3.7.1.slim.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-50users/js/menu.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-50users/js/stats.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-50users/js/theme.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-50users/req_create-loan-1115879796.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-50users/req_create-user-1116151887.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-50users/req_return-loan-123198912.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-50users/simulation.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-50users/style/bootstrap.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-50users/style/close.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-50users/style/executions.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-50users/style/expand.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-50users/style/favicon.ico" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-50users/style/fullscreen.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-50users/style/logo-dark.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-50users/style/logo-light.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-50users/style/sort-down.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-50users/style/sort-up.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-50users/style/sort.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-50users/style/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/tests/eda/durchlauf3-50users/style/time.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/k8s/base/core/core.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/k8s/base/core/core.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/k8s/base/monitoring/grafana.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/k8s/base/monitoring/grafana.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/k8s/base/monitoring/prometheus.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/k8s/base/monitoring/prometheus.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/k8s/eda/kafka-ui.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/k8s/eda/kafka-ui.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/k8s/eda/kafka.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/k8s/eda/kafka.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/openlibrary-bookservice/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/openlibrary-bookservice/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/openlibrary-bookservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/boundary/eda/BookConsumer.java" beforeDir="false" afterPath="$PROJECT_DIR$/openlibrary-bookservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/boundary/eda/BookConsumer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/openlibrary-bookservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/boundary/eda/BookProducer.java" beforeDir="false" afterPath="$PROJECT_DIR$/openlibrary-bookservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/boundary/eda/BookProducer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/openlibrary-bookservice/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/openlibrary-bookservice/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/openlibrary-common/src/main/java/de/hda/stdalacro/openlibrary/common/eda/config/KafkaConsumerConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/openlibrary-common/src/main/java/de/hda/stdalacro/openlibrary/common/eda/config/KafkaConsumerConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/openlibrary-common/src/main/java/de/hda/stdalacro/openlibrary/common/eda/config/KafkaProducerConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/openlibrary-common/src/main/java/de/hda/stdalacro/openlibrary/common/eda/config/KafkaProducerConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/openlibrary-core/docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/openlibrary-core/docker-compose.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/openlibrary-core/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/openlibrary-core/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/openlibrary-loanservice/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/openlibrary-loanservice/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/openlibrary-testing/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/openlibrary-testing/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/openlibrary-testing/src/test/java/BookSimulationConsumer.java" beforeDir="false" afterPath="$PROJECT_DIR$/openlibrary-testing/src/test/java/BookSimulationConsumer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/openlibrary-testing/src/test/java/EdaSimulation.java" beforeDir="false" afterPath="$PROJECT_DIR$/openlibrary-testing/src/test/java/EdaSimulation.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/openlibrary-testing/src/test/java/HybridSimulation.java" beforeDir="false" afterPath="$PROJECT_DIR$/openlibrary-testing/src/test/java/HybridSimulation.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/openlibrary-testing/src/test/java/RestSimulation.java" beforeDir="false" afterPath="$PROJECT_DIR$/openlibrary-testing/src/test/java/RestSimulation.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/openlibrary-testing/src/test/java/SimulationConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/openlibrary-testing/src/test/java/SimulationConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/openlibrary-userservice/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/openlibrary-userservice/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/start-env.sh" beforeDir="false" afterPath="$PROJECT_DIR$/start-env.sh" afterDir="false" />
+    </list>
+    <list id="21ff88cc-08ce-4805-80fd-b72dea886346" name="DON'T COMMIT" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_/Users/daniel/Desktop/Coding/openlibrary" value="38TuJk1nhaLWFO1RZ9rAUt18o7u" />
+    </persistenceIdMap>
+  </component>
+  <component name="CopilotUserSelectedModel">
+    <selectedModels>
+      <entry key="edit-panel" value="GPT-5 mini" />
+      <entry key="chat-panel" value="GPT-5 mini" />
+      <entry key="agent-panel" value="GPT-5 mini" />
+    </selectedModels>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Dockerfile" />
+        <option value="Exception" />
+        <option value="k6" />
+        <option value="JavaScript File" />
+        <option value="Enum" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitLabMergeRequestFiltersHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPENED&quot;,
+    &quot;assignee&quot;: {
+      &quot;type&quot;: &quot;org.jetbrains.plugins.gitlab.mergerequest.ui.filters.GitLabMergeRequestsFiltersValue.MergeRequestsMemberFilterValue.MergeRequestsAssigneeFilterValue&quot;,
+      &quot;username&quot;: &quot;stdalacro&quot;,
+      &quot;fullname&quot;: &quot;Daniel Lacroix&quot;
+    }
+  }
+}</component>
+  <component name="GitLabMergeRequestsSettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;first&quot;: &quot;https://code.fbi.h-da.de/stdalacro/openlibrary.git&quot;,
+    &quot;second&quot;: &quot;dffbf8b8-61eb-41f2-87d6-970a5e5bfe28&quot;
+  }
+}</component>
+  <component name="HttpClientOnboardingState">{
+  &quot;isOnboardingCommentShown&quot;: true
+}</component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;configuredContexts&quot;: [
+    {
+      &quot;name&quot;: &quot;iam-root-account@openlibrary-prod.eu-central-1.eksctl.io&quot;,
+      &quot;kubeConfigUrl&quot;: &quot;file:///Users/daniel/.kube/config&quot;
+    },
+    {
+      &quot;name&quot;: &quot;orbstack&quot;,
+      &quot;kubeConfigUrl&quot;: &quot;file:///Users/daniel/.kube/config&quot;
+    }
+  ],
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="38TuJk1nhaLWFO1RZ9rAUt18o7u" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Docker.Start Book Service Env.executor&quot;: &quot;Run&quot;,
+    &quot;Docker.Start Core Env.executor&quot;: &quot;Run&quot;,
+    &quot;Docker.Start Loan Service Env.executor&quot;: &quot;Run&quot;,
+    &quot;Docker.Start Local Environment.executor&quot;: &quot;Run&quot;,
+    &quot;Docker.Start User Service Env.executor&quot;: &quot;Run&quot;,
+    &quot;Docker.Start User Service Environment.executor&quot;: &quot;Run&quot;,
+    &quot;Docker.openlibrary-core.kafka-ui: Compose Deployment.executor&quot;: &quot;Run&quot;,
+    &quot;HTTP Request.generated-requests | #1.executor&quot;: &quot;Run&quot;,
+    &quot;HTTP Request.generated-requests | #2.executor&quot;: &quot;Run&quot;,
+    &quot;HTTP Request.generated-requests | #3.executor&quot;: &quot;Run&quot;,
+    &quot;HTTP Request.scratch | #2.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.Start EDA Gatling Test.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.Start Gatling Test.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.Start Hybrid Gatling Test.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.Start REST Gatling Test.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.mvn clean install.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHELLCHECK.PATH&quot;: &quot;/Users/daniel/Library/Application Support/JetBrains/IntelliJIdea2025.3/plugins/Shell Script/shellcheck&quot;,
+    &quot;Shell Script.restart-k8s-apps.sh.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.Start Book Service.executor&quot;: &quot;Debug&quot;,
+    &quot;Spring Boot.Start Core.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.Start Customer.executor&quot;: &quot;Debug&quot;,
+    &quot;Spring Boot.Start Driver.executor&quot;: &quot;Debug&quot;,
+    &quot;Spring Boot.Start Loan Service.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.Start Payment.executor&quot;: &quot;Debug&quot;,
+    &quot;Spring Boot.Start Restaurant.executor&quot;: &quot;Debug&quot;,
+    &quot;Spring Boot.Start User Service.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;k6.tests.js.executor&quot;: &quot;Run&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/daniel/Desktop/Coding/openlibrary/k8s/rest&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;run.configurations.included.in.services&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;/Users/daniel/Library/Application Support/JetBrains/IntelliJIdea2025.3/plugins/javascript-plugin/jsLanguageServicesImpl/external&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;postgresql&quot;
+    ],
+    &quot;com.intellij.ide.scratch.LRUPopupBuilder$1/&quot;: [
+      &quot;PostgreSQL&quot;
+    ],
+    &quot;com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File&quot;: [
+      &quot;HTTP Request&quot;,
+      &quot;TEXT&quot;
+    ]
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/k8s/rest" />
+      <recent name="$PROJECT_DIR$/openlibrary-bookservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice" />
+      <recent name="$PROJECT_DIR$/openlibrary-userservice/src/main/java/de/hda/stdalacro/openlibrary/userservice" />
+      <recent name="$PROJECT_DIR$/openlibrary-common/src/main/java/de/hda/stdalacro/openlibrary/common" />
+      <recent name="$PROJECT_DIR$/k8s" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/docs/tests/eda" />
+      <recent name="$PROJECT_DIR$/docs/tests/hybrid" />
+      <recent name="$PROJECT_DIR$/docs/tests/rest" />
+      <recent name="$PROJECT_DIR$" />
+      <recent name="$PROJECT_DIR$/k8s/eda/patches" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="configurationStatuses">
+      <map>
+        <entry key="HttpClient.HttpRequestRunConfigurationType">
+          <value>
+            <map>
+              <entry key="generated-requests | #3" value="STOPPED" />
+            </map>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="RunManager" selected="Docker.openlibrary-core.kafka-ui: Compose Deployment">
+    <configuration name="generated-requests | #3" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$APPLICATION_CONFIG_DIR$/scratches/generated-requests.http" executionIdentifier="#3" index="3" runType="Run single request">
+      <method v="2" />
+    </configuration>
+    <configuration name="scratch | #2" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$APPLICATION_CONFIG_DIR$/scratches/scratch.http" executionIdentifier="#2" index="2" runType="Run single request">
+      <method v="2" />
+    </configuration>
+    <configuration name="rest-tests.js" type="K6ConfigurationType" factoryName="k6" temporary="true" nameIsGenerated="true" show_console_on_std_err="false" show_console_on_std_out="false">
+      <option name="allowRunningInParallel" value="false" />
+      <option name="data">
+        <K6RunData>
+          <option name="additionalParams" value="" />
+          <option name="dashboard" value="false" />
+          <option name="envs">
+            <map />
+          </option>
+          <option name="nodeJsRef" value="project" />
+          <option name="nodeOptions" value="--experimental-transform-types --experimental-specifier-resolution=node --no-warnings" />
+          <option name="passParentEnvs" value="true" />
+          <option name="pty" value="true" />
+          <option name="script" value="$PROJECT_DIR$/tests/rest-tests.js" />
+          <option name="thresholdsAsTests" value="false" />
+          <option name="type" value="local" />
+          <option name="version" value="1" />
+          <option name="workingDir" value="$PROJECT_DIR$/tests" />
+        </K6RunData>
+      </option>
+      <option name="defaultTargetName" />
+      <option name="envs">
+        <map />
+      </option>
+      <option name="passParentEnvs" value="true" />
+      <option name="programParameters" value="" />
+      <option name="projectPathOnTarget" />
+      <option name="selectedOptions">
+        <list />
+      </option>
+      <option name="workingDirectory" value="$PROJECT_DIR$/tests" />
+      <option name="additionalParams" value="" />
+      <option name="dashboard" value="false" />
+      <option name="envs">
+        <map />
+      </option>
+      <option name="nodeJsRef" value="project" />
+      <option name="nodeOptions" value="--experimental-transform-types --experimental-specifier-resolution=node --no-warnings" />
+      <option name="passParentEnvs" value="true" />
+      <option name="pty" value="true" />
+      <option name="script" value="$PROJECT_DIR$/tests/rest-tests.js" />
+      <option name="thresholdsAsTests" value="false" />
+      <option name="type" value="local" />
+      <option name="version" value="1" />
+      <option name="workingDir" value="$PROJECT_DIR$/tests" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Start EDA Gatling Test" type="MavenRunConfiguration" factoryName="Maven">
+      <MavenSettings>
+        <option name="myGeneralSettings" />
+        <option name="myRunnerSettings" />
+        <option name="myRunnerParameters">
+          <MavenRunnerParameters>
+            <option name="cmdOptions" />
+            <option name="profiles">
+              <set />
+            </option>
+            <option name="goals">
+              <list>
+                <option value="gatling:test" />
+                <option value="-Dgatling.simulationClass=EdaSimulation" />
+              </list>
+            </option>
+            <option name="multimoduleDir" />
+            <option name="pomFileName" />
+            <option name="profilesMap">
+              <map />
+            </option>
+            <option name="projectsCmdOptionValues">
+              <list />
+            </option>
+            <option name="resolveToWorkspace" value="false" />
+            <option name="workingDirPath" value="$PROJECT_DIR$/openlibrary-testing" />
+          </MavenRunnerParameters>
+        </option>
+      </MavenSettings>
+      <method v="2" />
+    </configuration>
+    <configuration name="Start REST Gatling Test" type="MavenRunConfiguration" factoryName="Maven">
+      <MavenSettings>
+        <option name="myGeneralSettings" />
+        <option name="myRunnerSettings" />
+        <option name="myRunnerParameters">
+          <MavenRunnerParameters>
+            <option name="cmdOptions" />
+            <option name="profiles">
+              <set />
+            </option>
+            <option name="goals">
+              <list>
+                <option value="gatling:test" />
+                <option value="-Dgatling.simulationClass=RestSimulation" />
+              </list>
+            </option>
+            <option name="multimoduleDir" />
+            <option name="pomFileName" />
+            <option name="profilesMap">
+              <map />
+            </option>
+            <option name="projectsCmdOptionValues">
+              <list />
+            </option>
+            <option name="resolveToWorkspace" value="false" />
+            <option name="workingDirPath" value="$PROJECT_DIR$/openlibrary-testing" />
+          </MavenRunnerParameters>
+        </option>
+      </MavenSettings>
+      <method v="2" />
+    </configuration>
+    <configuration name="restart-k8s-apps.sh" type="ShConfigurationType" temporary="true">
+      <option name="SCRIPT_TEXT" value="" />
+      <option name="INDEPENDENT_SCRIPT_PATH" value="true" />
+      <option name="SCRIPT_PATH" value="$PROJECT_DIR$/tests/k8s/base/restart-k8s-apps.sh" />
+      <option name="SCRIPT_OPTIONS" value="" />
+      <option name="INDEPENDENT_SCRIPT_WORKING_DIRECTORY" value="true" />
+      <option name="SCRIPT_WORKING_DIRECTORY" value="$PROJECT_DIR$/tests/k8s/base" />
+      <option name="INDEPENDENT_INTERPRETER_PATH" value="true" />
+      <option name="INTERPRETER_PATH" value="/bin/zsh" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="EXECUTE_IN_TERMINAL" value="true" />
+      <option name="EXECUTE_SCRIPT_FILE" value="true" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <configuration name="OpenLibraryApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="openlibrary-core" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="de.hda.stdalacro.openlibrary.core.OpenLibraryApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OpenLibraryBookServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="openlibrary-bookservice" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="de.hda.stdalacro.openlibrary.bookservice.OpenLibraryBookServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OpenLibraryLoanServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="openlibrary-loanservice" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="de.hda.stdalacro.openlibrary.bookservice.OpenLibraryLoanServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OpenLibraryUserServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="openlibrary-userservice" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="de.hda.stdalacro.openlibrary.userservice.OpenLibraryUserServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="docker-deploy" factoryName="docker-compose.yml" temporary="true">
+      <deployment type="docker-compose.yml">
+        <settings />
+      </deployment>
+      <method v="2" />
+    </configuration>
+    <configuration name="openlibrary-core.kafka-ui: Compose Deployment" type="docker-deploy" factoryName="docker-compose.yml" temporary="true" server-name="Orbstack">
+      <deployment type="docker-compose.yml">
+        <settings>
+          <option name="services">
+            <list>
+              <option value="kafka-ui" />
+            </list>
+          </option>
+          <option name="sourceFilePath" value="openlibrary-core/docker-compose.yml" />
+        </settings>
+      </deployment>
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="Docker.openlibrary-core.kafka-ui: Compose Deployment" />
+      <item itemvalue="HTTP Request.generated-requests | #3" />
+      <item itemvalue="HTTP Request.scratch | #2" />
+      <item itemvalue="k6.rest-tests.js" />
+      <item itemvalue="Maven.Start REST Gatling Test" />
+      <item itemvalue="Maven.Start EDA Gatling Test" />
+      <item itemvalue="Shell Script.restart-k8s-apps.sh" />
+      <item itemvalue="Spring Boot.OpenLibraryApplication" />
+      <item itemvalue="Spring Boot.OpenLibraryBookServiceApplication" />
+      <item itemvalue="Spring Boot.OpenLibraryLoanServiceApplication" />
+      <item itemvalue="Spring Boot.OpenLibraryUserServiceApplication" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="HTTP Request.generated-requests | #3" />
+        <item itemvalue="Docker.openlibrary-core.kafka-ui: Compose Deployment" />
+        <item itemvalue="Shell Script.restart-k8s-apps.sh" />
+        <item itemvalue="k6.rest-tests.js" />
+        <item itemvalue="HTTP Request.scratch | #2" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.31033.145" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.31033.145" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="StructureViewState">
+    <option name="selectedTab" value="Logical" />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="2745bddd-5c86-43a3-ae47-9b2483cb789f" name="Changes" comment="" />
+      <changelist id="21ff88cc-08ce-4805-80fd-b72dea886346" name="DON'T CHANGE" comment="" />
+      <created>1768835812428</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1768835812428</updated>
+      <workItem from="1768835814113" duration="707000" />
+      <workItem from="1768836525513" duration="682000" />
+      <workItem from="1768840961501" duration="179000" />
+      <workItem from="1768841150710" duration="10057000" />
+      <workItem from="1769085158166" duration="16811000" />
+      <workItem from="1769170765940" duration="20873000" />
+      <workItem from="1769420859259" duration="2361000" />
+      <workItem from="1769424643135" duration="17527000" />
+      <workItem from="1769505638214" duration="18003000" />
+      <workItem from="1769591562805" duration="1690000" />
+      <workItem from="1769593325547" duration="14660000" />
+      <workItem from="1769681389975" duration="31450000" />
+      <workItem from="1770022880197" duration="23417000" />
+      <workItem from="1770109553175" duration="7263000" />
+      <workItem from="1770197132906" duration="10361000" />
+      <workItem from="1770210542373" duration="1716000" />
+      <workItem from="1770302392667" duration="1191000" />
+      <workItem from="1770543454737" duration="29886000" />
+      <workItem from="1770887481679" duration="17341000" />
+      <workItem from="1770974575829" duration="81357000" />
+      <workItem from="1771403283886" duration="12272000" />
+      <workItem from="1771497178447" duration="87835000" />
+      <workItem from="1771867796207" duration="863000" />
+      <workItem from="1771873004238" duration="5843000" />
+      <workItem from="1771923158713" duration="31556000" />
+      <workItem from="1772097423209" duration="452000" />
+      <workItem from="1772097913260" duration="1521000" />
+      <workItem from="1772273245657" duration="13127000" />
+    </task>
+    <task id="LOCAL-00040" summary="feat: reworked k8s folders + added eda">
+      <option name="closed" value="true" />
+      <created>1770029197523</created>
+      <option name="number" value="00040" />
+      <option name="presentableId" value="LOCAL-00040" />
+      <option name="project" value="LOCAL" />
+      <updated>1770029197523</updated>
+    </task>
+    <task id="LOCAL-00041" summary="feat: added eda to userservice">
+      <option name="closed" value="true" />
+      <created>1770030036539</created>
+      <option name="number" value="00041" />
+      <option name="presentableId" value="LOCAL-00041" />
+      <option name="project" value="LOCAL" />
+      <updated>1770030036539</updated>
+    </task>
+    <task id="LOCAL-00042" summary="feat: added kafka topics to all applications">
+      <option name="closed" value="true" />
+      <created>1770030448538</created>
+      <option name="number" value="00042" />
+      <option name="presentableId" value="LOCAL-00042" />
+      <option name="project" value="LOCAL" />
+      <updated>1770030448538</updated>
+    </task>
+    <task id="LOCAL-00043" summary="feat: added kafka config">
+      <option name="closed" value="true" />
+      <created>1770031508698</created>
+      <option name="number" value="00043" />
+      <option name="presentableId" value="LOCAL-00043" />
+      <option name="project" value="LOCAL" />
+      <updated>1770031508698</updated>
+    </task>
+    <task id="LOCAL-00044" summary="feat: added logging to kafka config">
+      <option name="closed" value="true" />
+      <created>1770032224861</created>
+      <option name="number" value="00044" />
+      <option name="presentableId" value="LOCAL-00044" />
+      <option name="project" value="LOCAL" />
+      <updated>1770032224861</updated>
+    </task>
+    <task id="LOCAL-00045" summary="feat: fixed eda tests and userservice with kafka">
+      <option name="closed" value="true" />
+      <created>1770042692156</created>
+      <option name="number" value="00045" />
+      <option name="presentableId" value="LOCAL-00045" />
+      <option name="project" value="LOCAL" />
+      <updated>1770042692156</updated>
+    </task>
+    <task id="LOCAL-00046" summary="feat: added eda for bookservice">
+      <option name="closed" value="true" />
+      <created>1770045156805</created>
+      <option name="number" value="00046" />
+      <option name="presentableId" value="LOCAL-00046" />
+      <option name="project" value="LOCAL" />
+      <updated>1770045156805</updated>
+    </task>
+    <task id="LOCAL-00047" summary="refactor: moved stuff around">
+      <option name="closed" value="true" />
+      <created>1770893132362</created>
+      <option name="number" value="00047" />
+      <option name="presentableId" value="LOCAL-00047" />
+      <option name="project" value="LOCAL" />
+      <updated>1770893132362</updated>
+    </task>
+    <task id="LOCAL-00048" summary="refactor: removed k6 scripts">
+      <option name="closed" value="true" />
+      <created>1770893186452</created>
+      <option name="number" value="00048" />
+      <option name="presentableId" value="LOCAL-00048" />
+      <option name="project" value="LOCAL" />
+      <updated>1770893186452</updated>
+    </task>
+    <task id="LOCAL-00049" summary="refactor: moved stuff around">
+      <option name="closed" value="true" />
+      <created>1770893198938</created>
+      <option name="number" value="00049" />
+      <option name="presentableId" value="LOCAL-00049" />
+      <option name="project" value="LOCAL" />
+      <updated>1770893198938</updated>
+    </task>
+    <task id="LOCAL-00050" summary="feat: improved book service performance">
+      <option name="closed" value="true" />
+      <created>1770893226288</created>
+      <option name="number" value="00050" />
+      <option name="presentableId" value="LOCAL-00050" />
+      <option name="project" value="LOCAL" />
+      <updated>1770893226288</updated>
+    </task>
+    <task id="LOCAL-00051" summary="feat: added testing module">
+      <option name="closed" value="true" />
+      <created>1770893563905</created>
+      <option name="number" value="00051" />
+      <option name="presentableId" value="LOCAL-00051" />
+      <option name="project" value="LOCAL" />
+      <updated>1770893563905</updated>
+    </task>
+    <task id="LOCAL-00052" summary="feat: enhanced json utils">
+      <option name="closed" value="true" />
+      <created>1770893634368</created>
+      <option name="number" value="00052" />
+      <option name="presentableId" value="LOCAL-00052" />
+      <option name="project" value="LOCAL" />
+      <updated>1770893634368</updated>
+    </task>
+    <task id="LOCAL-00053" summary="feat: added create user for eda simulation + enhanced kafka config">
+      <option name="closed" value="true" />
+      <created>1770893720921</created>
+      <option name="number" value="00053" />
+      <option name="presentableId" value="LOCAL-00053" />
+      <option name="project" value="LOCAL" />
+      <updated>1770893720921</updated>
+    </task>
+    <task id="LOCAL-00054" summary="fix: fixed failing pipeline with new testing module">
+      <option name="closed" value="true" />
+      <created>1770896141734</created>
+      <option name="number" value="00054" />
+      <option name="presentableId" value="LOCAL-00054" />
+      <option name="project" value="LOCAL" />
+      <updated>1770896141734</updated>
+    </task>
+    <task id="LOCAL-00055" summary="feat: added kafka ui to check during debugging">
+      <option name="closed" value="true" />
+      <created>1770904721964</created>
+      <option name="number" value="00055" />
+      <option name="presentableId" value="LOCAL-00055" />
+      <option name="project" value="LOCAL" />
+      <updated>1770904721964</updated>
+    </task>
+    <task id="LOCAL-00056" summary="feat: added EDA simulation with gatling">
+      <option name="closed" value="true" />
+      <created>1770911818981</created>
+      <option name="number" value="00056" />
+      <option name="presentableId" value="LOCAL-00056" />
+      <option name="project" value="LOCAL" />
+      <updated>1770911818981</updated>
+    </task>
+    <task id="LOCAL-00057" summary="refactor: improved code">
+      <option name="closed" value="true" />
+      <created>1770977065216</created>
+      <option name="number" value="00057" />
+      <option name="presentableId" value="LOCAL-00057" />
+      <option name="project" value="LOCAL" />
+      <updated>1770977065216</updated>
+    </task>
+    <task id="LOCAL-00058" summary="refactor: cleaned users resource and user service">
+      <option name="closed" value="true" />
+      <created>1770980415465</created>
+      <option name="number" value="00058" />
+      <option name="presentableId" value="LOCAL-00058" />
+      <option name="project" value="LOCAL" />
+      <updated>1770980415465</updated>
+    </task>
+    <task id="LOCAL-00059" summary="refactor: cleaned books resource and book service">
+      <option name="closed" value="true" />
+      <created>1770980609420</created>
+      <option name="number" value="00059" />
+      <option name="presentableId" value="LOCAL-00059" />
+      <option name="project" value="LOCAL" />
+      <updated>1770980609420</updated>
+    </task>
+    <task id="LOCAL-00060" summary="refactor: cleaned loan resource + service and else stuff">
+      <option name="closed" value="true" />
+      <created>1770985138229</created>
+      <option name="number" value="00060" />
+      <option name="presentableId" value="LOCAL-00060" />
+      <option name="project" value="LOCAL" />
+      <updated>1770985138229</updated>
+    </task>
+    <task id="LOCAL-00061" summary="feat: added hybrid simulation + fixed eda simulation and added transaction to user creation">
+      <option name="closed" value="true" />
+      <created>1770995296783</created>
+      <option name="number" value="00061" />
+      <option name="presentableId" value="LOCAL-00061" />
+      <option name="project" value="LOCAL" />
+      <updated>1770995296784</updated>
+    </task>
+    <task id="LOCAL-00062" summary="fix: fixed book mapper causing build issues">
+      <option name="closed" value="true" />
+      <created>1770995460107</created>
+      <option name="number" value="00062" />
+      <option name="presentableId" value="LOCAL-00062" />
+      <option name="project" value="LOCAL" />
+      <updated>1770995460107</updated>
+    </task>
+    <task id="LOCAL-00063" summary="feat: added prometheus and grafana for monitoring">
+      <option name="closed" value="true" />
+      <created>1771067705541</created>
+      <option name="number" value="00063" />
+      <option name="presentableId" value="LOCAL-00063" />
+      <option name="project" value="LOCAL" />
+      <updated>1771067705541</updated>
+    </task>
+    <task id="LOCAL-00064" summary="feat: added kafka to prometheus">
+      <option name="closed" value="true" />
+      <created>1771234647967</created>
+      <option name="number" value="00064" />
+      <option name="presentableId" value="LOCAL-00064" />
+      <option name="project" value="LOCAL" />
+      <updated>1771234647967</updated>
+    </task>
+    <task id="LOCAL-00065" summary="doc: added doc on all approaches">
+      <option name="closed" value="true" />
+      <created>1771234671012</created>
+      <option name="number" value="00065" />
+      <option name="presentableId" value="LOCAL-00065" />
+      <option name="project" value="LOCAL" />
+      <updated>1771234671012</updated>
+    </task>
+    <task id="LOCAL-00066" summary="feat: added run config to start all apps">
+      <option name="closed" value="true" />
+      <created>1771234689646</created>
+      <option name="number" value="00066" />
+      <option name="presentableId" value="LOCAL-00066" />
+      <option name="project" value="LOCAL" />
+      <updated>1771234689646</updated>
+    </task>
+    <task id="LOCAL-00067" summary="infra: added flag to control usage of kafka in apps + added prometheus and grafana">
+      <option name="closed" value="true" />
+      <created>1771237843598</created>
+      <option name="number" value="00067" />
+      <option name="presentableId" value="LOCAL-00067" />
+      <option name="project" value="LOCAL" />
+      <updated>1771237843598</updated>
+    </task>
+    <task id="LOCAL-00068" summary="fix: fixed kafka listener error when disabled">
+      <option name="closed" value="true" />
+      <created>1771238474415</created>
+      <option name="number" value="00068" />
+      <option name="presentableId" value="LOCAL-00068" />
+      <option name="project" value="LOCAL" />
+      <updated>1771238474415</updated>
+    </task>
+    <task id="LOCAL-00069" summary="fix: fixed kafka producer errors">
+      <option name="closed" value="true" />
+      <created>1771239387052</created>
+      <option name="number" value="00069" />
+      <option name="presentableId" value="LOCAL-00069" />
+      <option name="project" value="LOCAL" />
+      <updated>1771239387052</updated>
+    </task>
+    <task id="LOCAL-00070" summary="fix: added namespaces to kustomization yamls, fixed typo in spring datasource username env variable, fixed kafka config to correct env variable">
+      <option name="closed" value="true" />
+      <created>1771242368626</created>
+      <option name="number" value="00070" />
+      <option name="presentableId" value="LOCAL-00070" />
+      <option name="project" value="LOCAL" />
+      <updated>1771242368626</updated>
+    </task>
+    <task id="LOCAL-00071" summary="fix: renamed kafka service url env variable">
+      <option name="closed" value="true" />
+      <created>1771245560364</created>
+      <option name="number" value="00071" />
+      <option name="presentableId" value="LOCAL-00071" />
+      <option name="project" value="LOCAL" />
+      <updated>1771245560364</updated>
+    </task>
+    <task id="LOCAL-00072" summary="fix: renamed kafka service url env variable">
+      <option name="closed" value="true" />
+      <created>1771245565107</created>
+      <option name="number" value="00072" />
+      <option name="presentableId" value="LOCAL-00072" />
+      <option name="project" value="LOCAL" />
+      <updated>1771245565107</updated>
+    </task>
+    <task id="LOCAL-00073" summary="fix: renamed kafka service url env variable (again)">
+      <option name="closed" value="true" />
+      <created>1771245887703</created>
+      <option name="number" value="00073" />
+      <option name="presentableId" value="LOCAL-00073" />
+      <option name="project" value="LOCAL" />
+      <updated>1771245887703</updated>
+    </task>
+    <task id="LOCAL-00074" summary="fix: a lot regarding kafka and eda">
+      <option name="closed" value="true" />
+      <created>1771251249977</created>
+      <option name="number" value="00074" />
+      <option name="presentableId" value="LOCAL-00074" />
+      <option name="project" value="LOCAL" />
+      <updated>1771251249977</updated>
+    </task>
+    <task id="LOCAL-00075" summary="fix: rest implementation and deactivation of loan producer on hybrid approach">
+      <option name="closed" value="true" />
+      <created>1771251958211</created>
+      <option name="number" value="00075" />
+      <option name="presentableId" value="LOCAL-00075" />
+      <option name="project" value="LOCAL" />
+      <updated>1771251958211</updated>
+    </task>
+    <task id="LOCAL-00076" summary="feat: centralized config for all load tests + fixed issue with config map for each approach">
+      <option name="closed" value="true" />
+      <created>1771259424035</created>
+      <option name="number" value="00076" />
+      <option name="presentableId" value="LOCAL-00076" />
+      <option name="project" value="LOCAL" />
+      <updated>1771259424035</updated>
+    </task>
+    <task id="LOCAL-00077" summary="fix: fixed issue with eda implementation">
+      <option name="closed" value="true" />
+      <created>1771342265380</created>
+      <option name="number" value="00077" />
+      <option name="presentableId" value="LOCAL-00077" />
+      <option name="project" value="LOCAL" />
+      <updated>1771342265380</updated>
+    </task>
+    <task id="LOCAL-00078" summary="feat: removed pageable of books get endpoint">
+      <option name="closed" value="true" />
+      <created>1771518892943</created>
+      <option name="number" value="00078" />
+      <option name="presentableId" value="LOCAL-00078" />
+      <option name="project" value="LOCAL" />
+      <updated>1771518892943</updated>
+    </task>
+    <task id="LOCAL-00079" summary="feat: added REST http request size metric">
+      <option name="closed" value="true" />
+      <created>1771672744425</created>
+      <option name="number" value="00079" />
+      <option name="presentableId" value="LOCAL-00079" />
+      <option name="project" value="LOCAL" />
+      <updated>1771672744425</updated>
+    </task>
+    <task id="LOCAL-00080" summary="feat: fixed k8s deployments with kafka and monitoring">
+      <option name="closed" value="true" />
+      <created>1771672878621</created>
+      <option name="number" value="00080" />
+      <option name="presentableId" value="LOCAL-00080" />
+      <option name="project" value="LOCAL" />
+      <updated>1771672878621</updated>
+    </task>
+    <task id="LOCAL-00081" summary="doc: added documentation">
+      <option name="closed" value="true" />
+      <created>1771672892622</created>
+      <option name="number" value="00081" />
+      <option name="presentableId" value="LOCAL-00081" />
+      <option name="project" value="LOCAL" />
+      <updated>1771672892622</updated>
+    </task>
+    <task id="LOCAL-00082" summary="feat: reworked REST simulation">
+      <option name="closed" value="true" />
+      <created>1771672925096</created>
+      <option name="number" value="00082" />
+      <option name="presentableId" value="LOCAL-00082" />
+      <option name="project" value="LOCAL" />
+      <updated>1771672925096</updated>
+    </task>
+    <task id="LOCAL-00083" summary="feat: added policies for AWS and k8s to make volume claims work">
+      <option name="closed" value="true" />
+      <created>1771673013172</created>
+      <option name="number" value="00083" />
+      <option name="presentableId" value="LOCAL-00083" />
+      <option name="project" value="LOCAL" />
+      <updated>1771673013172</updated>
+    </task>
+    <task id="LOCAL-00084" summary="fix: fixed http request and response metrics collection">
+      <option name="closed" value="true" />
+      <created>1771673883847</created>
+      <option name="number" value="00084" />
+      <option name="presentableId" value="LOCAL-00084" />
+      <option name="project" value="LOCAL" />
+      <updated>1771673883847</updated>
+    </task>
+    <task id="LOCAL-00085" summary="fix: metrics for kafka">
+      <option name="closed" value="true" />
+      <created>1771675108597</created>
+      <option name="number" value="00085" />
+      <option name="presentableId" value="LOCAL-00085" />
+      <option name="project" value="LOCAL" />
+      <updated>1771675108597</updated>
+    </task>
+    <task id="LOCAL-00086" summary="feat: added per pod monitoring">
+      <option name="closed" value="true" />
+      <created>1771758245451</created>
+      <option name="number" value="00086" />
+      <option name="presentableId" value="LOCAL-00086" />
+      <option name="project" value="LOCAL" />
+      <updated>1771758245451</updated>
+    </task>
+    <task id="LOCAL-00087" summary="doc: added EDA 25 users test runs">
+      <option name="closed" value="true" />
+      <created>1771758324252</created>
+      <option name="number" value="00087" />
+      <option name="presentableId" value="LOCAL-00087" />
+      <option name="project" value="LOCAL" />
+      <updated>1771758324252</updated>
+    </task>
+    <task id="LOCAL-00088" summary="doc: added all EDA test runs">
+      <option name="closed" value="true" />
+      <created>1771839060460</created>
+      <option name="number" value="00088" />
+      <option name="presentableId" value="LOCAL-00088" />
+      <option name="project" value="LOCAL" />
+      <updated>1771839060461</updated>
+    </task>
+    <option name="localTasksCounter" value="89" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="feat: added kafka to prometheus" />
+    <MESSAGE value="doc: added doc on all approaches" />
+    <MESSAGE value="feat: added run config to start all apps" />
+    <MESSAGE value="infra: added flag to control usage of kafka in apps + added prometheus and grafana" />
+    <MESSAGE value="fix: fixed kafka listener error when disabled" />
+    <MESSAGE value="fix: fixed kafka producer errors" />
+    <MESSAGE value="fix: added namespaces to kustomization yamls, fixed typo in spring datasource username env variable, fixed kafka config to correct env variable" />
+    <MESSAGE value="fix: renamed kafka service url env variable" />
+    <MESSAGE value="fix: renamed kafka service url env variable (again)" />
+    <MESSAGE value="fix: a lot regarding kafka and eda" />
+    <MESSAGE value="fix: rest implementation and deactivation of loan producer on hybrid approach" />
+    <MESSAGE value="feat: centralized config for all load tests + fixed issue with config map for each approach" />
+    <MESSAGE value="EDA" />
+    <MESSAGE value="fix: fixed issue with eda implementation" />
+    <MESSAGE value="feat: removed pageable of books get endpoint" />
+    <MESSAGE value="feat: added REST http request size metric" />
+    <MESSAGE value="feat: fixed k8s deployments with kafka and monitoring" />
+    <MESSAGE value="doc: added documentation" />
+    <MESSAGE value="feat: reworked REST simulation" />
+    <MESSAGE value="feat: added policies for AWS and k8s to make volume claims work" />
+    <MESSAGE value="fix: fixed http request and response metrics collection" />
+    <MESSAGE value="fix: metrics for kafka" />
+    <MESSAGE value="feat: added per pod monitoring" />
+    <MESSAGE value="doc: added EDA 25 users test runs" />
+    <MESSAGE value="doc: added all EDA test runs" />
+    <option name="LAST_COMMIT_MESSAGE" value="doc: added all EDA test runs" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/openlibrary-bookservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/boundary/eda/BookConsumer.java</url>
+          <line>43</line>
+          <option name="timeStamp" value="19" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/openlibrary-loanservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/boundary/eda/LoanConsumer.java</url>
+          <line>38</line>
+          <option name="timeStamp" value="20" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/openlibrary-loanservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/boundary/eda/LoanConsumer.java</url>
+          <line>50</line>
+          <option name="timeStamp" value="22" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/openlibrary-loanservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/boundary/eda/LoanProducer.java</url>
+          <line>28</line>
+          <option name="timeStamp" value="23" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/openlibrary-loanservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/boundary/eda/LoanProducer.java</url>
+          <line>39</line>
+          <option name="timeStamp" value="24" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/openlibrary-bookservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/boundary/eda/BookConsumer.java</url>
+          <line>62</line>
+          <option name="timeStamp" value="25" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/openlibrary-bookservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/boundary/eda/BookProducer.java</url>
+          <line>80</line>
+          <option name="timeStamp" value="26" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>

@@ -1,0 +1,12 @@
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-core/src/main/java/de/hda/stdalacro/openlibrary/core/control/LoanBA.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-core/src/main/java/de/hda/stdalacro/openlibrary/core/control/UserBA.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-core/src/main/java/de/hda/stdalacro/openlibrary/core/OpenLibraryCoreConfig.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-core/src/main/java/de/hda/stdalacro/openlibrary/core/boundary/rest/LoansResource.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-core/src/main/java/de/hda/stdalacro/openlibrary/core/exceptions/UserException.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-core/src/main/java/de/hda/stdalacro/openlibrary/core/exceptions/LoanException.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-core/src/main/java/de/hda/stdalacro/openlibrary/core/OpenLibraryApplication.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-core/src/main/java/de/hda/stdalacro/openlibrary/core/boundary/rest/BooksResource.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-core/src/main/java/de/hda/stdalacro/openlibrary/core/healthcheck/HealthcheckResource.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-core/src/main/java/de/hda/stdalacro/openlibrary/core/control/BookBA.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-core/src/main/java/de/hda/stdalacro/openlibrary/core/boundary/rest/UsersResource.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-core/src/main/java/de/hda/stdalacro/openlibrary/core/exceptions/BookException.java

@@ -1,0 +1,47 @@
+# Book Service
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: openlib-core
+  namespace: openlibrary
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: openlib-core
+  template:
+    metadata:
+      labels:
+        app: openlib-core
+      annotations:
+        prometheus.io/scrape: "true"            # Enable scraping
+        prometheus.io/port: "9100"              # Node-exporter / cAdvisor port (via kubelet)
+        prometheus.io/path: "/metrics/cadvisor" # Endpoint to scrape container metrics
+    spec:
+      imagePullSecrets:
+        - name: gitlab-registry
+      containers:
+        - name: openlib-core
+          image: registry.code.fbi.h-da.de/stdalacro/openlibrary/openlibrary_core:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 8080
+          envFrom:
+            - configMapRef:
+                name: openlibrary-service-urls
+
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: openlib-core
+  namespace: openlibrary
+spec:
+  type: LoadBalancer            # make it externally accessible
+  selector:
+    app: openlib-core
+  ports:
+    - protocol: TCP
+      port: 8080            # inside-cluster port
+      targetPort: 8080      # container port

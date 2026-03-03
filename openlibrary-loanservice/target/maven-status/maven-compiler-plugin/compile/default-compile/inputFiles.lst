@@ -1,0 +1,11 @@
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-loanservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/exceptions/LoanServiceException.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-loanservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/boundary/eda/LoanConsumer.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-loanservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/healthcheck/HealthcheckResource.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-loanservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/boundary/eda/LoanProducer.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-loanservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/entity/LoanRepo.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-loanservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/entity/LoanBE.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-loanservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/OpenLibraryLoanServiceConfig.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-loanservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/OpenLibraryLoanServiceApplication.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-loanservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/boundary/rest/LoanServiceResource.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-loanservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/logging/RequestResponseLoggingInterceptor.java
+/Users/daniel/Desktop/Coding/openlibrary/openlibrary-loanservice/src/main/java/de/hda/stdalacro/openlibrary/bookservice/mapper/LoanMapper.java

@@ -1,0 +1,13 @@
+de/hda/stdalacro/openlibrary/bookservice/boundary/rest/LoanServiceResource.class
+de/hda/stdalacro/openlibrary/bookservice/entity/LoanBE.class
+de/hda/stdalacro/openlibrary/bookservice/boundary/eda/LoanProducer.class
+de/hda/stdalacro/openlibrary/bookservice/logging/RequestResponseLoggingInterceptor.class
+de/hda/stdalacro/openlibrary/bookservice/entity/LoanBE$LoanBEBuilder.class
+de/hda/stdalacro/openlibrary/bookservice/healthcheck/HealthcheckResource.class
+de/hda/stdalacro/openlibrary/bookservice/OpenLibraryLoanServiceApplication.class
+de/hda/stdalacro/openlibrary/bookservice/exceptions/LoanServiceException.class
+de/hda/stdalacro/openlibrary/bookservice/mapper/LoanMapperImpl.class
+de/hda/stdalacro/openlibrary/bookservice/entity/LoanRepo.class
+de/hda/stdalacro/openlibrary/bookservice/mapper/LoanMapper.class
+de/hda/stdalacro/openlibrary/bookservice/OpenLibraryLoanServiceConfig.class
+de/hda/stdalacro/openlibrary/bookservice/boundary/eda/LoanConsumer.class

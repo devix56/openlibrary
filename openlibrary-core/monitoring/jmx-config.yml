@@ -1,0 +1,9 @@
+# Source - https://stackoverflow.com/a/63617730
+# Posted by lokhnath thyagarajan
+# Retrieved 2026-02-28, License - CC BY-SA 4.0
+
+startDelaySeconds: 0
+lowercaseOutputName: false
+lowercaseOutputLabelNames: false
+ssl: false
+jmxUrl: service:jmx:rmi:///jndi/rmi://kafka:9092/jmxrmi

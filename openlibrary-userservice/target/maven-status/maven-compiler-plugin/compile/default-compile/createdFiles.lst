@@ -1,0 +1,14 @@
+de/hda/stdalacro/openlibrary/userservice/entity/UserBE.class
+de/hda/stdalacro/openlibrary/userservice/mapper/UserMapper.class
+de/hda/stdalacro/openlibrary/userservice/entity/UserBE$UserBEBuilder.class
+de/hda/stdalacro/openlibrary/userservice/boundary/rest/UserServiceResource.class
+de/hda/stdalacro/openlibrary/userservice/logging/RequestResponseLoggingInterceptor.class
+de/hda/stdalacro/openlibrary/userservice/healthcheck/HealthcheckResource.class
+de/hda/stdalacro/openlibrary/userservice/OpenLibraryUserServiceApplication.class
+de/hda/stdalacro/openlibrary/userservice/monitoring/HttpRequestSizeFilter.class
+de/hda/stdalacro/openlibrary/userservice/entity/UserRepo.class
+de/hda/stdalacro/openlibrary/userservice/OpenLibraryUserServiceConfig.class
+de/hda/stdalacro/openlibrary/userservice/mapper/UserMapperImpl.class
+de/hda/stdalacro/openlibrary/userservice/boundary/eda/UserConsumer.class
+de/hda/stdalacro/openlibrary/userservice/exceptions/UserServiceException.class
+de/hda/stdalacro/openlibrary/userservice/boundary/eda/UserProducer.class

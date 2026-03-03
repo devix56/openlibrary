@@ -1,0 +1,41 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: openlibrary
+
+resources:
+  # Kafka
+  - zookeeper.yaml
+  - kafka.yaml
+
+  # Everything except core
+  - ../base/common
+  - ../base/dbs
+  - ../base/apps
+
+  # Monitoring
+  - kafka-exporter.yaml
+  - kafka-ui.yaml
+
+configMapGenerator:
+  - name: openlibrary-global-flags
+    behavior: replace
+    literals:
+      - APP_KAFKA_ENABLED=true
+      - APP_USING_REST=false
+      - APP_USING_HYBRID=false
+    options:
+      disableNameSuffixHash: true
+
+patches:
+  - target:
+      kind: Deployment
+      name: bookservice
+    path: patches/bookservice-eda-patch.yaml
+  - target:
+      kind: Deployment
+      name: userservice
+    path: patches/userservice-eda-patch.yaml
+  - target:
+      kind: Deployment
+      name: loanservice
+    path: patches/loanservice-eda-patch.yaml

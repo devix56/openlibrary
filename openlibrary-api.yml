@@ -1,0 +1,274 @@
+openapi: 3.1.0
+info:
+  version: "1.0"
+  title: OpenLibrary API
+  summary: "API for my bachelor thesis project OpenLibrary"
+
+servers:
+  - url: "http://localhost:8080"
+    description: Dev Server
+
+paths:
+
+  ### User
+  /users:
+    post:
+      summary: "Create a new user"
+      operationId: createUser
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CreateUserDTO"
+      responses:
+        "201":
+          description: "Created"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/UserDTO"
+        "400":
+          description: "Bad Request - Invalid input"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorDTO"
+
+  # Loan Service
+  /loan:
+    post:
+      summary: "Create a new loan"
+      operationId: createLoan
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CreateLoanDTO"
+      responses:
+        "201":
+          description: "Created"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/LoanDTO"
+        "400":
+          description: "Bad Request - Invalid input"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorDTO"
+
+  /return/{loanId}:
+    post:
+      summary: "Return a loaned book"
+      operationId: returnLoan
+      parameters:
+        - name: loanId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        200:
+          description: "OK - Loan returned"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/LoanDTO"
+        404:
+          description: "Not Found - Loan does not exist"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorDTO"
+
+  /loans/{userId}:
+    get:
+      summary: "Get all loans of a user"
+      operationId: getLoansOfUser
+      parameters:
+        - name: userId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        200:
+          description: "OK - Loan returned"
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/LoanDTO"
+        404:
+          description: "Not Found - Loan does not exist"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorDTO"
+
+  # Books
+  /books:
+    get:
+      summary: "Get all books"
+      operationId: getAllBooks
+      responses:
+        200:
+          description: "OK - all books"
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/BookDTO"
+
+components:
+  schemas:
+    ErrorDTO:
+      type: object
+      properties:
+        timestamp:
+          type: string
+          format: date-time
+        status:
+          type: integer
+        error:
+          type: string
+        message:
+          type: string
+        stackTrace:
+          type: string
+      required:
+        - timestamp
+        - status
+        - error
+        - message
+        - stackTrace
+      example:
+        timestamp: "2019-09-16T22:14:45.624+0000"
+        status: 500
+        error: Internal Server Error
+        message: No message available
+        stackTrace: "java.lang.NullPointerException\n\tat com.example.MyClass.myMethod(MyClass.java:10)\n\tat ..."
+
+    ### User
+    BaseUserDTO:
+      type: object
+      properties:
+        name:
+          type: string
+        email:
+          type: string
+        password:
+          type: string
+      required:
+        - name
+        - email
+        - password
+
+    UserDTO:
+      type: object
+      allOf:
+        - $ref: "#/components/schemas/BaseUserDTO"
+      properties:
+        id:
+          type: string
+      required:
+        - id
+
+    CreateUserDTO:
+      type: object
+      allOf:
+        - $ref: "#/components/schemas/BaseUserDTO"
+      required:
+        - name
+        - email
+        - password
+
+    ### Loan
+    BaseLoanDTO:
+      type: object
+      properties:
+        userId:
+          type: string
+        bookId:
+          type: string
+        loanDate:
+          type: string
+          format: date-time
+        status:
+          $ref: "#/components/schemas/LoanStatus"
+      required:
+        - userId
+        - bookId
+        - status
+
+    LoanDTO:
+      type: object
+      allOf:
+        - $ref: "#/components/schemas/BaseLoanDTO"
+      properties:
+        id:
+          type: string
+      required:
+        - id
+
+    CreateLoanDTO:
+      type: object
+      properties:
+        userId:
+          type: string
+        bookId:
+          type: string
+      required:
+        - userId
+        - bookId
+
+    LoanStatus:
+      type: string
+      enum:
+        - ACTIVE
+        - RETURNED
+
+    ### Book
+    BookStatus:
+      type: string
+      enum:
+        - AVAILABLE
+        - LOANED
+
+    BaseBookDTO:
+      type: object
+      properties:
+        title:
+          type: string
+        author:
+          type: string
+        status:
+          $ref: "#/components/schemas/BookStatus"
+      required:
+        - title
+        - author
+        - status
+
+    BookDTO:
+      type: object
+      allOf:
+        - $ref: "#/components/schemas/BaseBookDTO"
+      properties:
+        id:
+          type: string
+      required:
+        - id
+
+    UpdateBookStatusDTO:
+      type: object
+      properties:
+        id:
+          type: string
+        status:
+          $ref: "#/components/schemas/BookStatus"
+      required:
+        - id
+        - status

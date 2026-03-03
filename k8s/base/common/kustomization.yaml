@@ -1,0 +1,16 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+resources:
+  - namespace.yaml
+  - env.yaml
+  - secrets.yaml
+
+configMapGenerator:
+  - name: openlibrary-global-flags
+    literals:
+      - APP_KAFKA_ENABLED=false
+      - APP_USING_REST=true
+      - APP_USING_HYBRID=false
+    options:
+      disableNameSuffixHash: true
